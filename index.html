@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing Plans</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="pricing">
+    <h1>Choose Your Perfect Plan</h1>
+    <p class="subtitle">Simple pricing. Powerful features.</p>
+
+    <div class="toggle">
+      <button id="monthly" class="active"
+        aria-pressed="true">Monthly</button>
+      <button id="yearly"
+        aria-pressed="false">Yearly</button>
+    </div>
+
+    <div class="cards">
+
+      <article class="card starter">
+        <h2>Starter</h2>
+        <p>Perfect for beginners</p>
+        <h3 class="price"
+          data-monthly="499"
+          data-yearly="4790">₹499</h3>
+        <p class="unit">per month</p>
+
+        <ul>
+          <li>5 Projects</li>
+          <li>Basic Support</li>
+          <li>10 GB Storage</li>
+          <li>Basic Analytics</li>
+          <li>Free Updates</li>
+        </ul>
+        <button class="choose">Get Started</button>
+      </article>
+
+      <article class="card popular">
+        <span class="ribbon">POPULAR</span>
+        <h2>Pro</h2>
+        <p>Perfect for professionals</p>
+        <h3 class="price"
+          data-monthly="999"
+          data-yearly="9590">₹999</h3>
+        <p class="unit">per month</p>
+
+        <ul>
+          <li>Unlimited Projects</li>
+          <li>Priority Support</li>
+          <li>100 GB Storage</li>
+          <li>Advanced Analytics</li>
+          <li>Premium Updates</li>
+        </ul>
+        <button class="choose">Choose Pro</button>
+      </article>
+
+      <article class="card team">
+        <h2>Team</h2>
+        <p>Perfect for businesses</p>
+        <h3 class="price"
+          data-monthly="1999"
+          data-yearly="19190">₹1999</h3>
+        <p class="unit">per month</p>
+
+        <ul>
+          <li>Unlimited Projects</li>
+          <li>24/7 Support</li>
+          <li>Unlimited Storage</li>
+          <li>Team Analytics</li>
+          <li>Custom Features</li>
+        </ul>
+        <button class="choose">Contact Us</button>
+      </article>
+
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

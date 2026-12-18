@@ -1,0 +1,157 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f3ff;
+  color: #202044;
+}
+
+.pricing {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.toggle {
+  margin-bottom: 40px;
+}
+
+.toggle button {
+  padding: 12px 25px;
+  border: none;
+  cursor: pointer;
+  border-radius: 25px;
+  background: white;
+  font-size: 15px;
+}
+
+.toggle button.active {
+  background: #5546e8;
+  color: white;
+}
+
+.cards {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  align-items: center;
+}
+
+.card {
+  position: relative;
+  background: white;
+  padding: 35px 25px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px #00000012;
+  transition: transform .25s ease,
+              box-shadow .25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px #00000025;
+}
+
+.card h2 {
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 32px;
+  margin-top: 25px;
+  color: #5546e8;
+}
+
+.unit {
+  color: #888;
+  margin: 8px 0 25px;
+}
+
+ul {
+  list-style: none;
+  text-align: left;
+  line-height: 2.5;
+}
+
+li::before {
+  content: "✓ ";
+  color: #5546e8;
+  font-weight: bold;
+}
+
+.popular {
+  border: 3px solid #5546e8;
+  transform: scale(1.05);
+}
+
+.ribbon {
+  display: inline-block;
+  background: #5546e8;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+  font-size: 12px;
+}
+
+.choose {
+  width: 100%;
+  padding: 13px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 8px;
+  background: #5546e8;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.choose:hover {
+  background: #3728c5;
+}
+
+button:focus-visible {
+  outline: 3px solid #17104f;
+  outline-offset: 4px;
+}
+
+@media (max-width: 800px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .popular {
+    order: -1;
+    transform: none;
+  }
+
+  .card {
+    margin-bottom: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+
+  .card:hover {
+    transform: none;
+  }
+}
